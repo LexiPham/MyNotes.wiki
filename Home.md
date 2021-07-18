@@ -1,9 +1,9 @@
-I. Defining project goals, scope and success criteria
+# [Defining project goals, scope and success criteria](https://www.youtube.com/watch?v=1eiTXSkKFtE&ab_channel=GoogleCareerCertificates)
 - Define and create project goals and deliverables
 - Define project scope, what's considered in-scope, out-of-scope, and scope creep
 - Explain how to define and measure a project's success criteria
 
-## S.M.A.R.T goals
+## I. S.M.A.R.T goals
 
 - Specific
 
@@ -46,3 +46,8 @@ I. Defining project goals, scope and success criteria
 - Time-bound
 
 > Has a deadline or clear time frame
+
+## II. Project scope
+
+
+
