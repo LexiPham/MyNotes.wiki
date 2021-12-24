@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=t7EYicEBfdQ
+
 # [Defining project goals, scope and success criteria](https://www.youtube.com/watch?v=1eiTXSkKFtE&ab_channel=GoogleCareerCertificates)
 - Define and create project goals and deliverables
 - Define project scope, what's considered in-scope, out-of-scope, and scope creep
